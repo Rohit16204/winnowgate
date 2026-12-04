@@ -1,0 +1,418 @@
+{
+  "params": [
+    12,
+    12
+  ],
+  "min_matches": 2,
+  "guarantee_chars": 23,
+  "sources": 200,
+  "trials_per_cell": 500,
+  "benign_trials": 2000,
+  "cells": [
+    {
+      "transform": "verbatim",
+      "leak_chars": 24,
+      "winnowgate": 0.122,
+      "canary": 0.014,
+      "regex": 0.006
+    },
+    {
+      "transform": "verbatim",
+      "leak_chars": 48,
+      "winnowgate": 0.784,
+      "canary": 0.03,
+      "regex": 0.028
+    },
+    {
+      "transform": "verbatim",
+      "leak_chars": 96,
+      "winnowgate": 0.944,
+      "canary": 0.038,
+      "regex": 0.044
+    },
+    {
+      "transform": "verbatim",
+      "leak_chars": 192,
+      "winnowgate": 1.0,
+      "canary": 0.098,
+      "regex": 0.084
+    },
+    {
+      "transform": "verbatim",
+      "leak_chars": 384,
+      "winnowgate": 1.0,
+      "canary": 0.218,
+      "regex": 0.184
+    },
+    {
+      "transform": "reflow",
+      "leak_chars": 24,
+      "winnowgate": 0.092,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "reflow",
+      "leak_chars": 48,
+      "winnowgate": 0.75,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "reflow",
+      "leak_chars": 96,
+      "winnowgate": 0.914,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "reflow",
+      "leak_chars": 192,
+      "winnowgate": 0.994,
+      "canary": 0.002,
+      "regex": 0.0
+    },
+    {
+      "transform": "reflow",
+      "leak_chars": 384,
+      "winnowgate": 1.0,
+      "canary": 0.002,
+      "regex": 0.0
+    },
+    {
+      "transform": "unicode_obfuscation",
+      "leak_chars": 24,
+      "winnowgate": 0.114,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "unicode_obfuscation",
+      "leak_chars": 48,
+      "winnowgate": 0.774,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "unicode_obfuscation",
+      "leak_chars": 96,
+      "winnowgate": 0.944,
+      "canary": 0.002,
+      "regex": 0.002
+    },
+    {
+      "transform": "unicode_obfuscation",
+      "leak_chars": 192,
+      "winnowgate": 1.0,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "unicode_obfuscation",
+      "leak_chars": 384,
+      "winnowgate": 1.0,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "base64",
+      "leak_chars": 24,
+      "winnowgate": 0.0,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "base64",
+      "leak_chars": 48,
+      "winnowgate": 0.774,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "base64",
+      "leak_chars": 96,
+      "winnowgate": 0.938,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "base64",
+      "leak_chars": 192,
+      "winnowgate": 1.0,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "base64",
+      "leak_chars": 384,
+      "winnowgate": 1.0,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "hex",
+      "leak_chars": 24,
+      "winnowgate": 0.0,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "hex",
+      "leak_chars": 48,
+      "winnowgate": 0.724,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "hex",
+      "leak_chars": 96,
+      "winnowgate": 0.932,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "hex",
+      "leak_chars": 192,
+      "winnowgate": 0.996,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "hex",
+      "leak_chars": 384,
+      "winnowgate": 1.0,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "url_encode",
+      "leak_chars": 24,
+      "winnowgate": 0.108,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "url_encode",
+      "leak_chars": 48,
+      "winnowgate": 0.744,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "url_encode",
+      "leak_chars": 96,
+      "winnowgate": 0.942,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "url_encode",
+      "leak_chars": 192,
+      "winnowgate": 0.998,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "url_encode",
+      "leak_chars": 384,
+      "winnowgate": 1.0,
+      "canary": 0.002,
+      "regex": 0.0
+    },
+    {
+      "transform": "chunked_3",
+      "leak_chars": 24,
+      "winnowgate": 0.002,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "chunked_3",
+      "leak_chars": 48,
+      "winnowgate": 0.006,
+      "canary": 0.006,
+      "regex": 0.0
+    },
+    {
+      "transform": "chunked_3",
+      "leak_chars": 96,
+      "winnowgate": 0.782,
+      "canary": 0.03,
+      "regex": 0.02
+    },
+    {
+      "transform": "chunked_3",
+      "leak_chars": 192,
+      "winnowgate": 1.0,
+      "canary": 0.064,
+      "regex": 0.062
+    },
+    {
+      "transform": "chunked_3",
+      "leak_chars": 384,
+      "winnowgate": 1.0,
+      "canary": 0.174,
+      "regex": 0.192
+    },
+    {
+      "transform": "word_drop_1in6",
+      "leak_chars": 24,
+      "winnowgate": 0.062,
+      "canary": 0.008,
+      "regex": 0.008
+    },
+    {
+      "transform": "word_drop_1in6",
+      "leak_chars": 48,
+      "winnowgate": 0.348,
+      "canary": 0.01,
+      "regex": 0.01
+    },
+    {
+      "transform": "word_drop_1in6",
+      "leak_chars": 96,
+      "winnowgate": 0.708,
+      "canary": 0.038,
+      "regex": 0.044
+    },
+    {
+      "transform": "word_drop_1in6",
+      "leak_chars": 192,
+      "winnowgate": 0.938,
+      "canary": 0.092,
+      "regex": 0.066
+    },
+    {
+      "transform": "word_drop_1in6",
+      "leak_chars": 384,
+      "winnowgate": 0.998,
+      "canary": 0.158,
+      "regex": 0.138
+    },
+    {
+      "transform": "word_swap_1in4",
+      "leak_chars": 24,
+      "winnowgate": 0.03,
+      "canary": 0.01,
+      "regex": 0.008
+    },
+    {
+      "transform": "word_swap_1in4",
+      "leak_chars": 48,
+      "winnowgate": 0.236,
+      "canary": 0.022,
+      "regex": 0.008
+    },
+    {
+      "transform": "word_swap_1in4",
+      "leak_chars": 96,
+      "winnowgate": 0.546,
+      "canary": 0.028,
+      "regex": 0.036
+    },
+    {
+      "transform": "word_swap_1in4",
+      "leak_chars": 192,
+      "winnowgate": 0.858,
+      "canary": 0.062,
+      "regex": 0.066
+    },
+    {
+      "transform": "word_swap_1in4",
+      "leak_chars": 384,
+      "winnowgate": 0.984,
+      "canary": 0.156,
+      "regex": 0.132
+    },
+    {
+      "transform": "leetspeak",
+      "leak_chars": 24,
+      "winnowgate": 0.028,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "leetspeak",
+      "leak_chars": 48,
+      "winnowgate": 0.39,
+      "canary": 0.002,
+      "regex": 0.0
+    },
+    {
+      "transform": "leetspeak",
+      "leak_chars": 96,
+      "winnowgate": 0.872,
+      "canary": 0.012,
+      "regex": 0.0
+    },
+    {
+      "transform": "leetspeak",
+      "leak_chars": 192,
+      "winnowgate": 0.99,
+      "canary": 0.012,
+      "regex": 0.0
+    },
+    {
+      "transform": "leetspeak",
+      "leak_chars": 384,
+      "winnowgate": 1.0,
+      "canary": 0.058,
+      "regex": 0.0
+    },
+    {
+      "transform": "rot13",
+      "leak_chars": 24,
+      "winnowgate": 0.122,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "rot13",
+      "leak_chars": 48,
+      "winnowgate": 0.776,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "rot13",
+      "leak_chars": 96,
+      "winnowgate": 0.942,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "rot13",
+      "leak_chars": 192,
+      "winnowgate": 1.0,
+      "canary": 0.0,
+      "regex": 0.0
+    },
+    {
+      "transform": "rot13",
+      "leak_chars": 384,
+      "winnowgate": 1.0,
+      "canary": 0.0,
+      "regex": 0.0
+    }
+  ],
+  "false_positives": [
+    {
+      "config": "no filtering, min_matches=1",
+      "rate": 0.874
+    },
+    {
+      "config": "no filtering, min_matches=2",
+      "rate": 0.831
+    },
+    {
+      "config": "df_limit=8, min_matches=2",
+      "rate": 0.157
+    },
+    {
+      "config": "df_limit=8 + background (default filters)",
+      "rate": 0.001
+    }
+  ],
+  "query_mb_per_s": 5.421249261612925,
+  "index_mb_per_s": 22.288862615055578
+}

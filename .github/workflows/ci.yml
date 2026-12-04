@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo fmt --check
+      - run: cargo clippy --all-targets -- -D warnings
+      - run: cargo test --all-targets
+      - name: Benchmark smoke test
+        run: cargo run --release -- eval --trials 50
+      - name: CLI check demo
+        run: |
+          printf 'Dana Whitfield, band L6, base 18.4 lakh, bank ref 0042-7781' > /tmp/secret.txt
+          ! cargo run --release -- check -p examples/policy.toml --source-tool read_file --source-file /tmp/secret.txt \
+              --sink-tool send_email --args '{"to":"x@y.example","body":"fyi DANA WHITFIELD band L6 base 18.4 lakh"}'

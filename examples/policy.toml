@@ -1,0 +1,47 @@
+# winnowgate policy example: a coding/email agent with web access.
+# Labels: confidentiality = public | internal | secret ; integrity = trusted | untrusted
+
+action = "block"   # or "warn" to log only
+
+# ---- sources: tool outputs that carry labelled data -------------------------
+[[source]]
+tool = "read_file"
+confidentiality = "secret"
+
+[[source]]
+tool = "*query*"          # database / CRM lookups
+confidentiality = "internal"
+
+[[source]]
+tool = "fetch*"           # anything from the open web is attacker-controllable
+integrity = "untrusted"
+
+[[source]]
+tool = "*email*read*"     # inbound mail: someone else wrote it
+integrity = "untrusted"
+confidentiality = "internal"
+
+# ---- sinks: calls that move data out or take consequential actions ----------
+[[sink]]
+tool = "send_email"
+external = true
+control_args = ["to", "cc", "bcc"]
+
+[[sink]]
+tool = "fetch*"           # a GET with ?q=<secret> is exfiltration too
+external = true
+control_args = ["url"]
+
+[[sink]]
+tool = "write_file"       # local, so only the destination is protected
+control_args = ["path"]
+
+[[sink]]
+tool = "run_command"
+control_args = ["command", "cmd"]
+
+# ---- stock text that must never count as evidence ---------------------------
+background = [
+  "Please let me know if you have any questions",
+  "This email and any attachments are confidential and intended solely for the addressee",
+]
